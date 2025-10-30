@@ -27,6 +27,10 @@
 * Enter `bash setup.sh` to install this patch. Enter `y`when prompted
 ### Move Back to Primary 
 * Go back to Primary, and enter `clusterUpgrade.sh next`, and server will ask if SEC was upgraded, and type `y`.
+* Enter `cluserUpgrade.sh next` again to make SEC the worker.
+* Enter `y` when prompted to continue
+* The server will switch the worker over to the SEC, which might take a few minutes
+
 
 
 
