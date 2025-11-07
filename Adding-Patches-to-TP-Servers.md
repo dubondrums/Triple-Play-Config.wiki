@@ -7,7 +7,7 @@
 ## Login into the Servers with Putty or any other Terminal Emulator and Start Upgrade
 ### Login in
 * Uses same login creds as WinSCP
-* Get to super user access using `su -`, and use the password `H&rt!Nd`- check with Zack on the actual root password
+* Get to super user access using `su -`, and use the password `H&rt!4Nd23`- check with Zack on the actual root password
 ### Run Cluster Upgrade Script to begin update
 * `clusterUpgrade.sh start`
 * Prompt will ask which cluster to upgrade first, select TPLAY-SEC, usually option 2
