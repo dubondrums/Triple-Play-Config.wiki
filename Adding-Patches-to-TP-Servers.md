@@ -34,7 +34,7 @@
 * When the prompt says the upgrade is done on the Primary, enter `clusterUpgrade.sh next`
 * This will put the cluster back together.
 
-### Finsih the Upgrade
+### Finish the Upgrade
 * Login into the UI on both the Primary and Secondary and check the clustering
 * Switch the worker back and forth from Primary to Secondary and back to check status. 
 * Under the Diagnositics tab under the Pri and Sec, under **Version**, check that the patch is shown
