@@ -26,7 +26,7 @@
 * Change the owner of the directory with 'chown nobody directory_name'. This adds the new directory to the "nobody" user group.
 * Change working directory to root with `cd /`, and then to home using `cd home`
 * Then change into **tpadmin** folder with `cd tpadmin`and then into the folder where the file(s) are.
-* Copy the new firmware file to the new directory with 'cp [source_file] [destination_directory]'
+* Copy the new firmware file to the new directory with `cp [source_file] [destination_directory]`
 * Change directory again back to the new directory, and verify with 'ls' that the new firmware is in the folder.
 * Perform the 'chmod' and 'chown' functions on the file itself with syntax listed above.
 * Once you verify the upload is done, go back to the Primary server and continue with 'clusterUpgrade.sh next' 
